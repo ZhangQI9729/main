@@ -5823,8 +5823,6 @@ $\mathbb P_T$ in Theorem~\ref{thm:main}.
 \end{proof}
 
 \clearpage
-% Fill in the GitHub URL after publication. An empty value suppresses the link.
-\newcommand*{\KawasakiGitHubURL}{}
 \subsection*{Formal verification}
 The accompanying Lean~4 development proves a formal version of
 Theorem~\ref{thm:main} in both temperature regimes. In the critical
@@ -5833,10 +5831,9 @@ Wick powers in Proposition~\ref{l:mom} directly from the microscopic
 assumptions. The file \texttt{ProofMap.md} relates the statements in
 this paper to their Lean counterparts and records differences in the
 proofs. The script \texttt{verify.sh} builds the development, audits
-its axiom dependencies and replays the proofs in the Lean kernel.%
-\ifx\KawasakiGitHubURL\empty\else
-  \space\href{\KawasakiGitHubURL}{GitHub repository}.%
-\fi
+its axiom dependencies and replays the proofs in the Lean kernel.
+The source code and verification log are available at
+\url{https://github.com/ZhangQI9729/main/tree/KawasakiLean}.
 
 \begin{thebibliography}{99}
 

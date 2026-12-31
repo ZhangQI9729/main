@@ -1,6 +1,6 @@
 KawasakiLean 0.1.0
 Verification record for Kawasaki_T2_dynamical_proof.tex
-Manuscript SHA-256  f35a3e235011c0c2df168ada32739900ca4b58ff30a6461999050e1013406e77
+Manuscript SHA-256  73b44fcad832838a2e452b24059d23efe9b4957f8ec314845f1edb82c946d839
 Manifest SHA-256    5e62a5dfe3e36b3a962003f6a09e1ed74b1dbe7e4c1807bcd0ab0695b2206a1c
 mathlib v4.28.0    8f9d9cff6bd728b17a24e163c9402775d9e6a365
 
@@ -11,11 +11,18 @@ dependencies and their build caches were reused. All 1615 project modules,
 including the root, were built. Per-module progress lines are omitted.
 Build completed successfully (4901 jobs).
 
-Final manuscript check
-After the full run, an unused publication link was removed from the TeX
-source. No statement, line reference or Lean file changed. Running
-LEAN_NUM_THREADS=3 lake env lean Audit.lean on the final manuscript and
-clean build produced the same audit output as step 2 below.
+Manuscript revision check
+Started   2026-12-31 05:58:06 UTC
+Finished  2026-12-31 06:00:11 UTC
+$ LEAN_NUM_THREADS=3 lake build Kawasaki
+Build completed successfully (4901 jobs).
+$ LEAN_NUM_THREADS=3 lake env lean Audit.lean
+
+The revised manuscript links to the KawasakiLean branch on GitHub.
+All 52 statement ranges and labels are unchanged. The audit output
+matched step 2 below byte for byte. The Lean sources and dependency
+manifest did not change. The kernel replay below is from the original
+verification run.
 
 Verification script
 Started   2026-12-31 05:31:06 UTC
