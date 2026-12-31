@@ -4,7 +4,7 @@ Qi Zhang (张琦)
 
 # Personal information
 
-I am a Assistant professor in Beijing Institute of Mathematical Sciences and Applications(BIMSA).
+I am currently an Assistant Professor at the Beijing Institute of Mathematical Sciences and Applications (BIMSA). I received my Ph.D. from the Illinois Institute of Technology and completed my postdoctoral research at the Yau Mathematical Sciences Center, Tsinghua University / BIMSA.
 
 # Research
-My research interests aim at stochastic analysis and partial differential equations (PDEs), specifically, singular stochastic partial differential equations (SPDEs) and stochastic differential equations (SDEs) with jump noise. These equations originally come from different systems with random fluctuation in quantum physics and non- equilibrium statistical physics.
+My primary research interests lie in stochastic dynamical systems, partial differential equations, and their applications in physics, finance, and machine learning.   
