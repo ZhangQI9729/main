@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+title: "KawasakiLean: A Lean 4 formalization of the Ising–Kac–Kawasaki limit to the stochastic Cahn–Hilliard equation"
+version: "0.1.0"
+message: "Please cite this version of KawasakiLean when using the formal proofs. Cite the accompanying paper for the mathematical results."
+authors:
+  - family-names: Zhang
+    given-names: Qi
+    affiliation: Beijing Institute of Mathematical Sciences and Applications
+abstract: >-
+  This Lean 4 project formalizes results on the scaling limit of two-dimensional
+  Ising–Kac–Kawasaki dynamics at fixed magnetization. It covers the critical
+  and stable Gaussian regimes, uniform equilibrium moments, approximation
+  of Wick powers, convergence of path laws and identification of the canonical
+  equilibrium measure. It includes a manuscript-to-proof index, a verification
+  script and an audit of axioms and proof dependencies.
+keywords:
+  - Lean 4
+  - formal verification
+  - Kawasaki dynamics
+  - stochastic Cahn–Hilliard equation
+  - Wick powers
+  - Gibbs measures
